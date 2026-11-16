@@ -7,6 +7,7 @@ body{min-height:100vh;display:flex;flex-direction:column}
 
 /* ── 헤더 ── */
 .header{display:flex;align-items:center;gap:16px;padding:13px 20px;border-bottom:1px solid var(--border);position:sticky;top:0;background:var(--bg);z-index:30}
+.logo-h1{margin:0;font-size:inherit;font-weight:inherit;line-height:inherit}
 .logo{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--accent)}
 .logo-icon{width:30px;height:30px}
 .logo-text{font-size:22px;font-weight:700;letter-spacing:-.5px;color:var(--text)}
@@ -268,3 +269,9 @@ body{min-height:100vh;display:flex;flex-direction:column}
 .legal ul{margin:0;padding-left:20px}
 .legal li{margin:6px 0}
 .legal li strong,.legal p strong{color:var(--text)}
+
+/* 소개 섹션 FAQ */
+.about-inner details{border-top:1px solid var(--border);padding:10px 0}
+.about-inner details:last-of-type{border-bottom:1px solid var(--border);margin-bottom:16px}
+.about-inner summary{cursor:pointer;font-weight:600;color:var(--text)}
+.about-inner details p{margin:8px 0 0}

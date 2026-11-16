@@ -373,6 +373,8 @@ async function boot() {
       console.warn('[대얌이] 카카오 연동 실패 — 목업으로 폴백합니다.', e);
       state.isKakao = false;
       kakao = null;
+      const badge = document.querySelector('.map-badge');
+      if (badge) badge.textContent = '예시 매장 · 실제 매장을 불러오지 못했어요 (새로고침해 보세요)';
     }
   }
   if (!map) map = createMapController($('mockMap'), { onMarkerClick: selectStore });

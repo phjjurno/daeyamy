@@ -97,10 +97,12 @@
 
   <!-- ══ 헤더 ══ -->
   <header class="header">
-    <a class="logo" href="./" aria-label="대얌이 홈으로 가기">
+    <h1 class="logo-h1">
+      <a class="logo" href="./" aria-label="대얌이 홈으로 가기">
       <svg class="icon logo-icon" aria-hidden="true"><use href="#icon-bowl"/></svg>
       <span class="logo-text">대얌이<em>DAEYAMY</em></span>
-    </a>
+      </a>
+    </h1>
     <p class="tagline">오늘 뭐 먹을지, 대얌이가 뽑아줄게요</p>
   </header>
 
@@ -110,7 +112,7 @@
     <section class="map-wrap" aria-label="내 주변 매장 지도">
       <div class="map-badge">
         <svg class="icon" style="width:15px;height:15px" aria-hidden="true"><use href="#icon-pin"/></svg>
-        목업 지도 · PART 2에서 카카오맵 연동
+        지도를 불러오는 중…
       </div>
       <div id="mockMap" class="mm"></div>
       <!-- 근처 주차장 찾기 (카카오 모드에서만 노출) -->
@@ -207,10 +209,27 @@
         카테고리별로 모두 불러옵니다 (반경이 넓으면 불러오는 데 잠시 걸릴 수 있어요).
         추천 결과는 완전한 무작위 — 광고나 순위가 아니에요.</p>
 
+      <h3>자주 묻는 질문</h3>
+      <details>
+        <summary>내 위치가 저장되나요?</summary>
+        <p>아니요. "내 위치"를 누르면 브라우저가 위치 권한을 묻고, 허용한 경우에만 현재 좌표로 주변 매장을 찾습니다. 좌표는 매장 검색에만 쓰이고 대얌이 서버에 저장하지 않아요. 권한을 거부해도 동네 이름으로 검색하면 똑같이 쓸 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>추천 결과는 정말 무작위인가요?</summary>
+        <p>네. 후보에 남은 매장 중에서 다트·룰렛·구슬 뽑기가 무작위로 한 곳을 고릅니다. 광고비나 제휴로 순서를 바꾸지 않아요. 마음에 안 들면 제외 칩으로 종류를 빼고 다시 뽑으면 됩니다.</p>
+      </details>
+      <details>
+        <summary>매장 정보는 어디서 오나요?</summary>
+        <p>카카오 로컬 데이터의 음식점·카페 분류와 술집 키워드 검색 결과를 사용합니다. 영업시간이나 휴무는 바뀔 수 있으니, 가기 전에 당첨 카드의 "지도" 버튼으로 카카오맵에서 한 번 확인하세요.</p>
+      </details>
+      <details>
+        <summary>휴대폰에서도 쓸 수 있나요?</summary>
+        <p>네. 휴대폰 브라우저에서 위치 권한을 허용하면 지금 있는 곳 주변으로 바로 찾아 줍니다. 당첨 결과는 카카오톡 등으로 친구에게 공유할 수 있어요.</p>
+      </details>
       <nav class="about-links" aria-label="정책 및 문의">
-        <a href="privacy.html">개인정보처리방침</a>
+        <a href="/privacy">개인정보처리방침</a>
         <span aria-hidden="true">·</span>
-        <a href="terms.html">이용약관</a>
+        <a href="/terms">이용약관</a>
         <span aria-hidden="true">·</span>
         <a href="mailto:vspo2@yonsei.ac.kr">문의(Contact)</a>
       </nav>
